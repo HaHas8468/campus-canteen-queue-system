@@ -1,0 +1,265 @@
+{
+  "session": {
+    "start": "2026-05-22T11:38:54.004205",
+    "end": "2026-05-22T12:39:19.133488",
+    "duration_min": 60.41882138333334,
+    "duration_sec": 3625.129283,
+    "total_arrivals": 188,
+    "complete_records": 188,
+    "anomalies": 0
+  },
+  "arrival_process": {
+    "lam_per_min": 3.1116131645007594,
+    "lam_per_sec": 0.05186021940834599,
+    "minute_counts_mean": 3.1333333333333333,
+    "minute_counts_var": 4.897175141242938,
+    "var_over_mean": 1.562928236566895,
+    "poisson_test": {
+      "chi2": 2.865182220188043,
+      "critical_value": 9.487729036781154,
+      "p_value": 0.5806343185417537,
+      "df": "df=4, λ̂=3.133, n=60",
+      "reject_h0": "False"
+    }
+  },
+  "service_time": {
+    "n": 188,
+    "E_S_seconds": 81.28984043085107,
+    "std_seconds": 35.90068886661023,
+    "var": 1288.859461097152,
+    "CV": 0.44163807772693353,
+    "min": 2.787695,
+    "max": 180.644996,
+    "median": 78.091351,
+    "exponential_ks": {
+      "test_name": "服务时间 Exponential K-S 检验",
+      "statistic": 0.2791687365102087,
+      "p_value": 1.8945573063455737e-13,
+      "critical_value": 0.09918819421856831,
+      "reject_h0": "True",
+      "note": "n=188, E[S]=81.29"
+    },
+    "lognormal_ks": {
+      "test_name": "服务时间 Lognormal K-S 检验",
+      "statistic": 0.13690794388699945,
+      "p_value": 0.001553095507298627,
+      "critical_value": 0.09918819421856831,
+      "reject_h0": "True",
+      "note": "n=188, μ_log=4.262, σ_log=0.613"
+    },
+    "gamma_ks": {
+      "test_name": "服务时间 Gamma K-S 检验",
+      "statistic": 0.09804940886799329,
+      "p_value": 0.050257361050214056,
+      "critical_value": 0.09918819421856831,
+      "reject_h0": "False",
+      "note": "n=188, shape=3.826, scale=21.246"
+    }
+  },
+  "waiting": {
+    "mean_seconds": 159.84744317021278,
+    "median_seconds": 147.92760550000003,
+    "max_seconds": 405.987304,
+    "satisfaction_5min_pct": 89.8936170212766
+  },
+  "sojourn": {
+    "mean_seconds": 241.1372836010638,
+    "median_seconds": 241.014466
+  },
+  "concurrent_service": {
+    "max": 9.0,
+    "mean": 4.212121212121212,
+    "median": 4.0
+  },
+  "mm1": {
+    "lam_per_min": 3.1116131645007594,
+    "mu_per_min": 0.7380996159174257,
+    "rho": 4.215708960413371,
+    "is_stable": false
+  },
+  "mmc": {
+    "3": {
+      "rho": 1.4052363201377904,
+      "is_stable": false,
+      "P_wait": null,
+      "Lq": null,
+      "L": null,
+      "Wq_sec": null,
+      "W_sec": null
+    },
+    "4": {
+      "rho": 1.0539272401033428,
+      "is_stable": false,
+      "P_wait": null,
+      "Lq": null,
+      "L": null,
+      "Wq_sec": null,
+      "W_sec": null
+    },
+    "5": {
+      "rho": 0.8431417920826743,
+      "is_stable": true,
+      "P_wait": 0.6402424823684525,
+      "Lq": 3.441421402927885,
+      "L": 7.657130363341256,
+      "Wq_sec": 66.35956118562137,
+      "W_sec": 147.64940161647246
+    },
+    "6": {
+      "rho": 0.7026181600688952,
+      "is_stable": true,
+      "P_wait": 0.3402012350291275,
+      "Lq": 0.8037866934467431,
+      "L": 5.0194956538601145,
+      "Wq_sec": 15.4990993601039,
+      "W_sec": 96.78893979095497
+    },
+    "7": {
+      "rho": 0.6022441372019102,
+      "is_stable": true,
+      "P_wait": 0.1675671519725258,
+      "Lq": 0.25371426118815665,
+      "L": 4.469423221601528,
+      "Wq_sec": 4.8922712646164745,
+      "W_sec": 86.18211169546755
+    },
+    "8": {
+      "rho": 0.5269636200516714,
+      "is_stable": true,
+      "P_wait": 0.07628342740879854,
+      "Lq": 0.08497991436024518,
+      "L": 4.300688874773616,
+      "Wq_sec": 1.6386339149689206,
+      "W_sec": 82.92847434582
+    },
+    "9": {
+      "rho": 0.4684121067125968,
+      "is_stable": true,
+      "P_wait": 0.032065810182359586,
+      "Lq": 0.028254995816552043,
+      "L": 4.243963956229924,
+      "Wq_sec": 0.544829854923539,
+      "W_sec": 81.83467028577462
+    }
+  },
+  "best_c": 5,
+  "mg1": {
+    "E_S_min": 1.3548306738475178,
+    "CV": 0.4416380777269336,
+    "rho": 4.215708960413371,
+    "is_stable": false,
+    "Lq": null,
+    "Wq_sec": null
+  },
+  "optimization": {
+    "current": {
+      "c": 5,
+      "Wq": 66.35956118562137,
+      "Lq": 3.441421402927885
+    },
+    "A_add_1_server": {
+      "c": 6,
+      "Wq": 15.4990993601039,
+      "Lq": 0.8037866934467431
+    },
+    "B_speed_up_50pct": {
+      "c": 5,
+      "mu_factor": 1.5,
+      "Wq": 4.747625105930507,
+      "Lq": 0.24621287966212796
+    },
+    "C_split_traffic_half": {
+      "c": 5,
+      "lam_factor": 0.5,
+      "Wq": 2.027067912009317,
+      "Lq": 0.05256209333621049
+    },
+    "D_combo": {
+      "c": 6,
+      "mu_factor": 1.3,
+      "Wq": 3.0315655665895953,
+      "Lq": 0.15721765543412314
+    },
+    "target_60s_min_c": 6
+  },
+  "time_buckets": [
+    {
+      "start": "11:38",
+      "end": "11:43",
+      "count": 18,
+      "lambda_per_min": 3.6
+    },
+    {
+      "start": "11:43",
+      "end": "11:48",
+      "count": 10,
+      "lambda_per_min": 2.0
+    },
+    {
+      "start": "11:48",
+      "end": "11:53",
+      "count": 18,
+      "lambda_per_min": 3.6
+    },
+    {
+      "start": "11:53",
+      "end": "11:58",
+      "count": 23,
+      "lambda_per_min": 4.6
+    },
+    {
+      "start": "11:58",
+      "end": "12:03",
+      "count": 19,
+      "lambda_per_min": 3.8
+    },
+    {
+      "start": "12:03",
+      "end": "12:08",
+      "count": 14,
+      "lambda_per_min": 2.8
+    },
+    {
+      "start": "12:08",
+      "end": "12:13",
+      "count": 14,
+      "lambda_per_min": 2.8
+    },
+    {
+      "start": "12:13",
+      "end": "12:18",
+      "count": 26,
+      "lambda_per_min": 5.2
+    },
+    {
+      "start": "12:18",
+      "end": "12:23",
+      "count": 25,
+      "lambda_per_min": 5.0
+    },
+    {
+      "start": "12:23",
+      "end": "12:28",
+      "count": 7,
+      "lambda_per_min": 1.4
+    },
+    {
+      "start": "12:28",
+      "end": "12:33",
+      "count": 6,
+      "lambda_per_min": 1.2
+    },
+    {
+      "start": "12:33",
+      "end": "12:38",
+      "count": 8,
+      "lambda_per_min": 1.6
+    },
+    {
+      "start": "12:38",
+      "end": "12:43",
+      "count": 0,
+      "lambda_per_min": 0.0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"timestamp": "2026-05-22T22:26:10.249141", "event_type": "session_start", "person_id": null, "note": null, "undone": false}
+{"timestamp": "2026-05-22T22:26:12.560070", "event_type": "arrive", "person_id": 1, "note": null, "undone": false}
+{"timestamp": "2026-05-22T22:26:17.405058", "event_type": "start_service", "person_id": 1, "note": null, "undone": false}
+{"timestamp": "2026-05-22T22:26:20.884687", "event_type": "leave", "person_id": 1, "note": null, "undone": false}
